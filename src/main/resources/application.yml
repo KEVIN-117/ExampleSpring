@@ -1,0 +1,4 @@
+# spring.application.name=ExampleSpring
+spring:
+  application:
+    name: ExampleSpring
